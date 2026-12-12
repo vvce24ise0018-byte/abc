@@ -1,7 +1,7 @@
 print("Hello World!")
 
 a = 10
-b = 30
+b = 50
 
 sum = a + b
 
