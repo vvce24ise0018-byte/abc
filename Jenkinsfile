@@ -12,7 +12,7 @@ pipeline {
         stage('Build & Execute Script') {
             steps {
                 echo 'Running app.py...'
-                bat 'python app.py'
+                bat 'py app.py'
             }
         }
 
